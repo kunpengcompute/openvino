@@ -16,15 +16,15 @@ OpenVINO是开源的深度学习推理优化框架，利用硬件特性加速AI�
 ├── docs/                                            # 文档
 │   └── zh                                           # 中文文档
 │       ├── installation_guide.md                    # 安装指南
-│       ├── quick_start.md                           # 快速入门
 │       └── LICENSE                                  # 文档许可证
 ├── examples
 │   ├── facenet                                      # 人脸识别FaceNet示例   
-│   │   ├── dataset                                  # LFW数据集
 │   │   ├── facenet_inference.py                     # 模型转换与推理
+│   │   ├── README.md                                # 示例说明文档
 │   └── ultra-lightweight-face-detection-rfb-320     # 人脸检测示例
 │       ├── test_face_detection_FRB320.py            # 模型转换与推理
-│       └── test_face.jpg / face_result.jpg          # 检测图像/结果
+│       ├── README.md                                # 示例说明文档
+│       └── face_test.jpg / face_result.jpg          # 检测图像/结果
 ├── LICENSE                                          # 开源许可证
 └── README.md                                        # 项目说明文档
 ```
